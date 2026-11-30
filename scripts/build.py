@@ -25,7 +25,7 @@ from render import render_site
 
 SITE_URL = "https://lynshen-team.github.io/llm-token-ruler/"
 REPO_URL = "https://github.com/LynShen-Team/llm-token-ruler"
-PRICEBOOK_SITE = "https://lynshen-team.github.io/llm-pricebook/"
+PRICEBOOK_SITE = "https://lynshen-team.github.io/ai-almanac/prices/"
 
 
 def load_schema(name: str) -> dict:
@@ -211,7 +211,7 @@ def main() -> int:
             "price": "per 1M tokens, llm-pricebook prices[0] (standard tier, no region)",
         },
         "prices": {
-            "source": "https://lynshen-team.github.io/llm-pricebook/v1/models.json",
+            "source": "https://lynshen-team.github.io/ai-almanac/prices/v1/models.json",
             "generated_at": pricebook["generated_at"],
             "fx": {"date": fx["date"], "source": fx["source"], "per_usd": {k: per_usd[k] for k in ("USD", "CNY") if k in per_usd}},
         },

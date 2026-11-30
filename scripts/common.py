@@ -14,7 +14,7 @@ import yaml
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CORPUS_DIR = ROOT / "corpus"
 MEASUREMENTS = ROOT / "data" / "measurements.json"
-PRICEBOOK_URL = "https://lynshen-team.github.io/llm-pricebook/v1/models.json"
+PRICEBOOK_URL = "https://lynshen-team.github.io/ai-almanac/prices/v1/models.json"
 USER_AGENT = "llm-token-ruler (+https://github.com/LynShen-Team/llm-token-ruler)"
 
 # --- text statistics -------------------------------------------------------------------------------------------
