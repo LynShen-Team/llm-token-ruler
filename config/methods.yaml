@@ -1,0 +1,166 @@
+# How each model is measured. Only official sources are allowed:
+#   - tiktoken (OpenAI's tokenizer library) for the OpenAI models it maps to an encoding;
+#   - a tokenizer file published on the provider's own Hugging Face account, for the API model that has the
+#     same name as that open-weight release;
+#   - the provider's own token-counting API (see `api` below), which needs a key held as a repository secret.
+# A model that none of these covers is listed as "not measured". Nothing is estimated.
+version: 1
+
+tiktoken:
+  # OpenAI models in llm-pricebook are mapped with tiktoken.encoding_name_for_model(). Models it does not
+  # know (for example newer families) are not guessed; they need the counting API.
+  provider: openai
+
+huggingface:
+  - repo: deepseek-ai/DeepSeek-V4-Pro
+    file: tokenizer.json
+    models: [deepseek/deepseek-v4-pro]
+  - repo: deepseek-ai/DeepSeek-V4.1-Flash
+    file: tokenizer.json
+    models: [deepseek/deepseek-flash]
+    basis: "llm-pricebook lists deepseek-flash as DeepSeek V4.1 Flash; the dated 1017 release ships the same tokenizer.json."
+  - repo: Qwen/Qwen3.8-2.4T-A95B
+    file: tokenizer.json
+    models: [alibaba/qwen3.8-2.4t-a95b]
+  - repo: Qwen/Qwen3.8-27B
+    file: tokenizer.json
+    models: [alibaba/qwen3.8-27b]
+  - repo: Qwen/Qwen3.6-27B
+    file: tokenizer.json
+    models: [alibaba/qwen3.6-27b]
+  - repo: Qwen/Qwen3.6-35B-A3B
+    file: tokenizer.json
+    models: [alibaba/qwen3.6-35b-a3b]
+  - repo: Qwen/Qwen3.5-397B-A17B
+    file: tokenizer.json
+    models: [alibaba/qwen3.5-397b-a17b]
+  - repo: Qwen/Qwen3.5-122B-A10B
+    file: tokenizer.json
+    models: [alibaba/qwen3.5-122b-a10b]
+  - repo: Qwen/Qwen3.5-35B-A3B
+    file: tokenizer.json
+    models: [alibaba/qwen3.5-35b-a3b]
+  - repo: Qwen/Qwen3.5-27B
+    file: tokenizer.json
+    models: [alibaba/qwen3.5-27b]
+  - repo: zai-org/GLM-5.3
+    file: tokenizer.json
+    models: [zhipu/glm-5.3]
+  - repo: zai-org/GLM-5.3-Flash
+    file: tokenizer.json
+    models: [zhipu/glm-5.3-flash]
+  - repo: zai-org/GLM-5.2
+    file: tokenizer.json
+    models: [zhipu/glm-5.2]
+  - repo: zai-org/GLM-5.1
+    file: tokenizer.json
+    models: [zhipu/glm-5.1]
+  - repo: zai-org/GLM-5
+    file: tokenizer.json
+    models: [zhipu/glm-5]
+  - repo: zai-org/GLM-4.7
+    file: tokenizer.json
+    models: [zhipu/glm-4.7]
+  - repo: zai-org/GLM-4.7-Flash
+    file: tokenizer.json
+    models: [zhipu/glm-4.7-flash]
+  - repo: zai-org/GLM-4.6
+    file: tokenizer.json
+    models: [zhipu/glm-4.6]
+  - repo: zai-org/GLM-4.5
+    file: tokenizer.json
+    models: [zhipu/glm-4.5]
+  - repo: zai-org/GLM-4.5-Air
+    file: tokenizer.json
+    models: [zhipu/glm-4.5-air]
+  - repo: zai-org/GLM-4.6V
+    file: tokenizer.json
+    models: [zhipu/glm-4.6v]
+  - repo: zai-org/GLM-4.6V-Flash
+    file: tokenizer.json
+    models: [zhipu/glm-4.6v-flash]
+  - repo: zai-org/GLM-4.5V
+    file: tokenizer.json
+    models: [zhipu/glm-4.5v]
+  - repo: moonshotai/Kimi-K3.1-Pro
+    kind: kimi-tiktoken
+    file: tiktoken.model
+    pattern_file: tokenization_kimi.py
+    models: [moonshot/kimi-k3.1-pro, moonshot/kimi-k3.1-pro-highspeed]
+    basis: "The highspeed model is the same model served faster, per Moonshot's model list."
+  - repo: moonshotai/Kimi-K3
+    kind: kimi-tiktoken
+    file: tiktoken.model
+    pattern_file: tokenization_kimi.py
+    models: [moonshot/kimi-k3]
+  - repo: MiniMaxAI/MiniMax-M3
+    file: tokenizer.json
+    models: [minimax/MiniMax-M3]
+  - repo: MiniMaxAI/MiniMax-M3.1-Flash
+    file: tokenizer.json
+    models: [minimax/MiniMax-M3.1-Flash]
+  - repo: stepfun-ai/Step-5-Preview
+    file: tokenizer.json
+    models: [stepfun/step-5-preview]
+  - repo: stepfun-ai/Step-3.7-Flash
+    file: tokenizer.json
+    models: [stepfun/step-3.7-flash]
+  - repo: stepfun-ai/Step-3.5-Flash
+    file: tokenizer.json
+    models: [stepfun/step-3.5-flash, stepfun/step-3.5-flash-2603]
+    basis: "step-3.5-flash-2603 is a dated snapshot of step-3.5-flash."
+  - repo: mistralai/Mistral-Large-4-1T-A52B
+    file: tokenizer.json
+    models: [mistral/mistral-large-4-0]
+  - repo: mistralai/Mistral-Small-4-119B-2603
+    file: tokenizer.json
+    models: [mistral/mistral-small-2603]
+  - repo: mistralai/Ministral-3-14B-Instruct-2512
+    file: tokenizer.json
+    models: [mistral/ministral-14b-2512]
+  - repo: mistralai/Ministral-3-8B-Instruct-2512
+    file: tokenizer.json
+    models: [mistral/ministral-8b-2512]
+  - repo: mistralai/Ministral-3-3B-Instruct-2512
+    file: tokenizer.json
+    models: [mistral/ministral-3b-2512]
+
+# Official token-counting APIs. Each runs only when its secret is set in the repository; without it the
+# provider's models stay "not measured". `models: pricebook` = every non-deprecated model of that provider in
+# llm-pricebook that no local tokenizer above covers.
+api:
+  - provider: anthropic
+    secret: ANTHROPIC_API_KEY
+    kind: anthropic-count-tokens
+    endpoint: https://api.anthropic.com/v1/messages/count_tokens
+    docs: https://docs.anthropic.com/en/docs/build-with-claude/token-counting
+  - provider: openai
+    secret: OPENAI_API_KEY
+    kind: openai-input-tokens
+    endpoint: https://api.openai.com/v1/responses/input_tokens
+    docs: https://platform.openai.com/docs/api-reference/responses/input-tokens
+  - provider: google
+    secret: GEMINI_API_KEY
+    kind: gemini-count-tokens
+    endpoint: https://generativelanguage.googleapis.com/v1beta/models/{model}:countTokens
+    docs: https://ai.google.dev/api/tokens
+  - provider: xai
+    secret: XAI_API_KEY
+    kind: xai-tokenize-text
+    endpoint: https://api.x.ai/v1/tokenize-text
+    docs: https://docs.x.ai/docs/api-reference#tokenize-text
+  - provider: bytedance
+    secret: ARK_API_KEY
+    kind: ark-tokenization
+    endpoint: https://ark.cn-beijing.volces.com/api/v3/tokenization
+    docs: https://www.volcengine.com/docs/82379/1528728
+  - provider: alibaba
+    secret: DASHSCOPE_API_KEY
+    kind: dashscope-tokenizer
+    endpoint: https://dashscope.aliyuncs.com/api/v1/tokenizer
+    docs: https://help.aliyun.com/zh/model-studio/token-api
+  - provider: zhipu
+    secret: ZHIPU_API_KEY
+    kind: zhipu-tokenizer
+    endpoint: https://open.bigmodel.cn/api/paas/v4/tokenizer
+    docs: https://docs.bigmodel.cn/api-reference/模型api/文本分词器

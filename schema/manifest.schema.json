@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lynshen-team.github.io/llm-token-ruler/v1/manifest.schema.json",
+  "title": "llm-token-ruler corpus manifest",
+  "type": "object",
+  "required": ["version", "samples"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "samples": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "lang", "kind", "unit", "headline", "source", "license"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+          "title": {
+            "type": "object", "required": ["zh", "en"], "additionalProperties": false,
+            "properties": { "zh": { "type": "string" }, "en": { "type": "string" } }
+          },
+          "lang": { "type": "string" },
+          "kind": { "enum": ["news", "chat", "encyclopedia", "legal", "classical", "mixed", "literature", "code"] },
+          "unit": { "enum": ["hanzi", "zi", "char", "word"] },
+          "headline": { "type": "boolean" },
+          "parallel": { "type": "string" },
+          "source": {
+            "type": "object", "required": ["name", "urls", "author", "retrieved"], "additionalProperties": false,
+            "properties": {
+              "name": { "type": "string" },
+              "urls": { "type": "array", "items": { "type": "string", "format": "uri" } },
+              "author": { "type": "string" },
+              "retrieved": { "type": "string", "format": "date" }
+            }
+          },
+          "license": {
+            "type": "object", "required": ["id", "url"], "additionalProperties": false,
+            "properties": { "id": { "type": "string" }, "url": { "type": "string", "format": "uri" } }
+          },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

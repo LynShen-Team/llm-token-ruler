@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # A new tiktoken or tokenizers release arrives as a pull request; merging it re-runs the measuring job.
+  - package-ecosystem: uv
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

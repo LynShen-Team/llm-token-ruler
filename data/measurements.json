@@ -1,0 +1,1182 @@
+{
+  "version": 1,
+  "corpus": {
+    "zh-news": "99d21643a1e9b4656642143d04ec3a5e9314faa6f45b30d2f1cecbffec51eac9",
+    "zh-chat": "9df2c3f4a8e3a5055bab065555d82e070f52576b0c0d4ee4720dd842e523d258",
+    "zh-wiki": "a9bf9cc2b8da27183eb8ad093617c08c4f29bcf8cb44f4e67161eed640bb2c64",
+    "udhr-zh": "ebf8e99c54d99539615d4d0fd2c00861fc4b68bfdd41becc93ad6f31dd7b0243",
+    "zh-classical": "1443801e3ff86d92b8b01f2a79ae0d846fc19bceecf7c963591590541b060f59",
+    "zh-en-tech": "8404b3ddf3456dfbefaad524ac4200fcf60a625dd397e536bd680cd207d46f7f",
+    "udhr-en": "39f1f62c3247820a0df9c5746854d79dbb6ebdba144aad5a73d84e92aa095298",
+    "ja-wiki": "686f81db127d9ca6ad56c04ddd5281a8c6778437bf17a19a05cce1717ca8386b",
+    "ja-literature": "fbc3b08f085fce1bdff8dacd0406274570e12a9722e10be54385a390dc0f6d99",
+    "code-python": "646a3af8c4752f08a9ecbedb2284b5b88ade8bf7c95a2117432e72f5807ef7dd",
+    "code-zh-comments": "773bc1d8d6f4b3a934a9f58f38709b3354a161a481666283a66d3dad62c82d87"
+  },
+  "methods": [
+    {
+      "id": "hf-qwen3.5-122b-a10b",
+      "kind": "hf-tokenizers",
+      "provider": "alibaba",
+      "label": "Qwen/Qwen3.5-122B-A10B tokenizer.json",
+      "models": [
+        "alibaba/qwen3.5-122b-a10b"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/dc4d348443bc740c68e2d77492492c11606384d5/tokenizer.json",
+        "repo": "Qwen/Qwen3.5-122B-A10B",
+        "revision": "dc4d348443bc740c68e2d77492492c11606384d5",
+        "file": "tokenizer.json",
+        "file_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 599,
+        "zh-chat": 409,
+        "zh-wiki": 533,
+        "udhr-zh": 583,
+        "zh-classical": 585,
+        "zh-en-tech": 475,
+        "udhr-en": 745,
+        "ja-wiki": 408,
+        "ja-literature": 783,
+        "code-python": 1154,
+        "code-zh-comments": 506
+      }
+    },
+    {
+      "id": "hf-qwen3.5-27b",
+      "kind": "hf-tokenizers",
+      "provider": "alibaba",
+      "label": "Qwen/Qwen3.5-27B tokenizer.json",
+      "models": [
+        "alibaba/qwen3.5-27b"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/Qwen/Qwen3.5-27B/blob/81a287ca484a5e71148f5beb7f367bb5286d70f9/tokenizer.json",
+        "repo": "Qwen/Qwen3.5-27B",
+        "revision": "81a287ca484a5e71148f5beb7f367bb5286d70f9",
+        "file": "tokenizer.json",
+        "file_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 599,
+        "zh-chat": 409,
+        "zh-wiki": 533,
+        "udhr-zh": 583,
+        "zh-classical": 585,
+        "zh-en-tech": 475,
+        "udhr-en": 745,
+        "ja-wiki": 408,
+        "ja-literature": 783,
+        "code-python": 1154,
+        "code-zh-comments": 506
+      }
+    },
+    {
+      "id": "hf-qwen3.5-35b-a3b",
+      "kind": "hf-tokenizers",
+      "provider": "alibaba",
+      "label": "Qwen/Qwen3.5-35B-A3B tokenizer.json",
+      "models": [
+        "alibaba/qwen3.5-35b-a3b"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B/blob/2508b2437e382c605eb0fc52b83f5545960f6b4a/tokenizer.json",
+        "repo": "Qwen/Qwen3.5-35B-A3B",
+        "revision": "2508b2437e382c605eb0fc52b83f5545960f6b4a",
+        "file": "tokenizer.json",
+        "file_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 599,
+        "zh-chat": 409,
+        "zh-wiki": 533,
+        "udhr-zh": 583,
+        "zh-classical": 585,
+        "zh-en-tech": 475,
+        "udhr-en": 745,
+        "ja-wiki": 408,
+        "ja-literature": 783,
+        "code-python": 1154,
+        "code-zh-comments": 506
+      }
+    },
+    {
+      "id": "hf-qwen3.5-397b-a17b",
+      "kind": "hf-tokenizers",
+      "provider": "alibaba",
+      "label": "Qwen/Qwen3.5-397B-A17B tokenizer.json",
+      "models": [
+        "alibaba/qwen3.5-397b-a17b"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B/blob/8472618112abcbd45acbcdc58436aff4233c23f7/tokenizer.json",
+        "repo": "Qwen/Qwen3.5-397B-A17B",
+        "revision": "8472618112abcbd45acbcdc58436aff4233c23f7",
+        "file": "tokenizer.json",
+        "file_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 599,
+        "zh-chat": 409,
+        "zh-wiki": 533,
+        "udhr-zh": 583,
+        "zh-classical": 585,
+        "zh-en-tech": 475,
+        "udhr-en": 745,
+        "ja-wiki": 408,
+        "ja-literature": 783,
+        "code-python": 1154,
+        "code-zh-comments": 506
+      }
+    },
+    {
+      "id": "hf-qwen3.6-27b",
+      "kind": "hf-tokenizers",
+      "provider": "alibaba",
+      "label": "Qwen/Qwen3.6-27B tokenizer.json",
+      "models": [
+        "alibaba/qwen3.6-27b"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/Qwen/Qwen3.6-27B/blob/1cda14dd71a3f47115850eb790f416f165da1cb5/tokenizer.json",
+        "repo": "Qwen/Qwen3.6-27B",
+        "revision": "1cda14dd71a3f47115850eb790f416f165da1cb5",
+        "file": "tokenizer.json",
+        "file_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 599,
+        "zh-chat": 409,
+        "zh-wiki": 533,
+        "udhr-zh": 583,
+        "zh-classical": 585,
+        "zh-en-tech": 475,
+        "udhr-en": 745,
+        "ja-wiki": 408,
+        "ja-literature": 783,
+        "code-python": 1154,
+        "code-zh-comments": 506
+      }
+    },
+    {
+      "id": "hf-qwen3.6-35b-a3b",
+      "kind": "hf-tokenizers",
+      "provider": "alibaba",
+      "label": "Qwen/Qwen3.6-35B-A3B tokenizer.json",
+      "models": [
+        "alibaba/qwen3.6-35b-a3b"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/345d467b117d1fd5eda9b879a5988de9ae5f47a7/tokenizer.json",
+        "repo": "Qwen/Qwen3.6-35B-A3B",
+        "revision": "345d467b117d1fd5eda9b879a5988de9ae5f47a7",
+        "file": "tokenizer.json",
+        "file_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 599,
+        "zh-chat": 409,
+        "zh-wiki": 533,
+        "udhr-zh": 583,
+        "zh-classical": 585,
+        "zh-en-tech": 475,
+        "udhr-en": 745,
+        "ja-wiki": 408,
+        "ja-literature": 783,
+        "code-python": 1154,
+        "code-zh-comments": 506
+      }
+    },
+    {
+      "id": "hf-qwen3.8-2.4t-a95b",
+      "kind": "hf-tokenizers",
+      "provider": "alibaba",
+      "label": "Qwen/Qwen3.8-2.4T-A95B tokenizer.json",
+      "models": [
+        "alibaba/qwen3.8-2.4t-a95b"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/4f885e51d6bbfee5866446d56d3f96f336c39723/tokenizer.json",
+        "repo": "Qwen/Qwen3.8-2.4T-A95B",
+        "revision": "4f885e51d6bbfee5866446d56d3f96f336c39723",
+        "file": "tokenizer.json",
+        "file_sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 599,
+        "zh-chat": 409,
+        "zh-wiki": 533,
+        "udhr-zh": 583,
+        "zh-classical": 585,
+        "zh-en-tech": 475,
+        "udhr-en": 745,
+        "ja-wiki": 408,
+        "ja-literature": 783,
+        "code-python": 1154,
+        "code-zh-comments": 506
+      }
+    },
+    {
+      "id": "hf-qwen3.8-27b",
+      "kind": "hf-tokenizers",
+      "provider": "alibaba",
+      "label": "Qwen/Qwen3.8-27B tokenizer.json",
+      "models": [
+        "alibaba/qwen3.8-27b"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/Qwen/Qwen3.8-27B/blob/37561816e66b5b9153b1b64c10968c18c1e6f4a0/tokenizer.json",
+        "repo": "Qwen/Qwen3.8-27B",
+        "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+        "file": "tokenizer.json",
+        "file_sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 599,
+        "zh-chat": 409,
+        "zh-wiki": 533,
+        "udhr-zh": 583,
+        "zh-classical": 585,
+        "zh-en-tech": 475,
+        "udhr-en": 745,
+        "ja-wiki": 408,
+        "ja-literature": 783,
+        "code-python": 1154,
+        "code-zh-comments": 506
+      }
+    },
+    {
+      "id": "hf-deepseek-v4-pro",
+      "kind": "hf-tokenizers",
+      "provider": "deepseek",
+      "label": "deepseek-ai/DeepSeek-V4-Pro tokenizer.json",
+      "models": [
+        "deepseek/deepseek-v4-pro"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/b5968e9190ef611bbf34a7229255be88a0e937c1/tokenizer.json",
+        "repo": "deepseek-ai/DeepSeek-V4-Pro",
+        "revision": "b5968e9190ef611bbf34a7229255be88a0e937c1",
+        "file": "tokenizer.json",
+        "file_sha256": "8f9f37ca37fdc4f5fd36d5cf4d3b0e8392edb4e894fd10cc0d70b4957c8633cf",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 594,
+        "zh-chat": 403,
+        "zh-wiki": 512,
+        "udhr-zh": 573,
+        "zh-classical": 577,
+        "zh-en-tech": 479,
+        "udhr-en": 714,
+        "ja-wiki": 465,
+        "ja-literature": 953,
+        "code-python": 1132,
+        "code-zh-comments": 494
+      }
+    },
+    {
+      "id": "hf-deepseek-v4.1-flash",
+      "kind": "hf-tokenizers",
+      "provider": "deepseek",
+      "label": "deepseek-ai/DeepSeek-V4.1-Flash tokenizer.json",
+      "models": [
+        "deepseek/deepseek-flash"
+      ],
+      "basis": "llm-pricebook lists deepseek-flash as DeepSeek V4.1 Flash; the dated 1017 release ships the same tokenizer.json.",
+      "source": {
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/314113f8a7dadb388215396ba5fbee2c610a04d6/tokenizer.json",
+        "repo": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "revision": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+        "file": "tokenizer.json",
+        "file_sha256": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 594,
+        "zh-chat": 403,
+        "zh-wiki": 512,
+        "udhr-zh": 573,
+        "zh-classical": 577,
+        "zh-en-tech": 479,
+        "udhr-en": 714,
+        "ja-wiki": 465,
+        "ja-literature": 953,
+        "code-python": 1132,
+        "code-zh-comments": 494
+      }
+    },
+    {
+      "id": "hf-minimax-m3",
+      "kind": "hf-tokenizers",
+      "provider": "minimax",
+      "label": "MiniMaxAI/MiniMax-M3 tokenizer.json",
+      "models": [
+        "minimax/MiniMax-M3"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3/blob/8f11016727d9e05be3ca12d45ce8ad88ccb2bafe/tokenizer.json",
+        "repo": "MiniMaxAI/MiniMax-M3",
+        "revision": "8f11016727d9e05be3ca12d45ce8ad88ccb2bafe",
+        "file": "tokenizer.json",
+        "file_sha256": "bb1f1626cf01448f1e3b6036d0a061ffc66c91d9046aada14ea23a5441b5ad6e",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 569,
+        "zh-chat": 378,
+        "zh-wiki": 473,
+        "udhr-zh": 559,
+        "zh-classical": 560,
+        "zh-en-tech": 440,
+        "udhr-en": 709,
+        "ja-wiki": 345,
+        "ja-literature": 694,
+        "code-python": 1085,
+        "code-zh-comments": 471
+      }
+    },
+    {
+      "id": "hf-minimax-m3.1-flash",
+      "kind": "hf-tokenizers",
+      "provider": "minimax",
+      "label": "MiniMaxAI/MiniMax-M3.1-Flash tokenizer.json",
+      "models": [
+        "minimax/MiniMax-M3.1-Flash"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/blob/ce7f4df87d2e05262f5775f373dac4772f134041/tokenizer.json",
+        "repo": "MiniMaxAI/MiniMax-M3.1-Flash",
+        "revision": "ce7f4df87d2e05262f5775f373dac4772f134041",
+        "file": "tokenizer.json",
+        "file_sha256": "bb1f1626cf01448f1e3b6036d0a061ffc66c91d9046aada14ea23a5441b5ad6e",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 569,
+        "zh-chat": 378,
+        "zh-wiki": 473,
+        "udhr-zh": 559,
+        "zh-classical": 560,
+        "zh-en-tech": 440,
+        "udhr-en": 709,
+        "ja-wiki": 345,
+        "ja-literature": 694,
+        "code-python": 1085,
+        "code-zh-comments": 471
+      }
+    },
+    {
+      "id": "hf-ministral-3-14b-instruct-2512",
+      "kind": "hf-tokenizers",
+      "provider": "mistral",
+      "label": "mistralai/Ministral-3-14B-Instruct-2512 tokenizer.json",
+      "models": [
+        "mistral/ministral-14b-2512"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512/blob/d5c22c88d8d86ab6a1eb7a0a804720a111810dee/tokenizer.json",
+        "repo": "mistralai/Ministral-3-14B-Instruct-2512",
+        "revision": "d5c22c88d8d86ab6a1eb7a0a804720a111810dee",
+        "file": "tokenizer.json",
+        "file_sha256": "99cf274236c60277fcfad861a5a1007518687ad06ba8938760f50b55ffa0b1ef",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 955,
+        "zh-chat": 590,
+        "zh-wiki": 734,
+        "udhr-zh": 916,
+        "zh-classical": 697,
+        "zh-en-tech": 731,
+        "udhr-en": 738,
+        "ja-wiki": 600,
+        "ja-literature": 983,
+        "code-python": 1112,
+        "code-zh-comments": 538
+      }
+    },
+    {
+      "id": "hf-ministral-3-3b-instruct-2512",
+      "kind": "hf-tokenizers",
+      "provider": "mistral",
+      "label": "mistralai/Ministral-3-3B-Instruct-2512 tokenizer.json",
+      "models": [
+        "mistral/ministral-3b-2512"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512/blob/d07744a1b69c36ce86636d90ac03c7ca710d40d4/tokenizer.json",
+        "repo": "mistralai/Ministral-3-3B-Instruct-2512",
+        "revision": "d07744a1b69c36ce86636d90ac03c7ca710d40d4",
+        "file": "tokenizer.json",
+        "file_sha256": "99cf274236c60277fcfad861a5a1007518687ad06ba8938760f50b55ffa0b1ef",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 955,
+        "zh-chat": 590,
+        "zh-wiki": 734,
+        "udhr-zh": 916,
+        "zh-classical": 697,
+        "zh-en-tech": 731,
+        "udhr-en": 738,
+        "ja-wiki": 600,
+        "ja-literature": 983,
+        "code-python": 1112,
+        "code-zh-comments": 538
+      }
+    },
+    {
+      "id": "hf-ministral-3-8b-instruct-2512",
+      "kind": "hf-tokenizers",
+      "provider": "mistral",
+      "label": "mistralai/Ministral-3-8B-Instruct-2512 tokenizer.json",
+      "models": [
+        "mistral/ministral-8b-2512"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512/blob/d2ff65a33fc5f72d77a65a2bc366feefd44ca320/tokenizer.json",
+        "repo": "mistralai/Ministral-3-8B-Instruct-2512",
+        "revision": "d2ff65a33fc5f72d77a65a2bc366feefd44ca320",
+        "file": "tokenizer.json",
+        "file_sha256": "99cf274236c60277fcfad861a5a1007518687ad06ba8938760f50b55ffa0b1ef",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 955,
+        "zh-chat": 590,
+        "zh-wiki": 734,
+        "udhr-zh": 916,
+        "zh-classical": 697,
+        "zh-en-tech": 731,
+        "udhr-en": 738,
+        "ja-wiki": 600,
+        "ja-literature": 983,
+        "code-python": 1112,
+        "code-zh-comments": 538
+      }
+    },
+    {
+      "id": "hf-mistral-large-4-1t-a52b",
+      "kind": "hf-tokenizers",
+      "provider": "mistral",
+      "label": "mistralai/Mistral-Large-4-1T-A52B tokenizer.json",
+      "models": [
+        "mistral/mistral-large-4-0"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/6c0166e17ab8a3d504ff1553804abec9fb0993dc/tokenizer.json",
+        "repo": "mistralai/Mistral-Large-4-1T-A52B",
+        "revision": "6c0166e17ab8a3d504ff1553804abec9fb0993dc",
+        "file": "tokenizer.json",
+        "file_sha256": "23a444357919e98375ac640bdd08723430ba5965da96c5f920ee2bad2390dc3e",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 805,
+        "zh-chat": 532,
+        "zh-wiki": 670,
+        "udhr-zh": 791,
+        "zh-classical": 693,
+        "zh-en-tech": 597,
+        "udhr-en": 744,
+        "ja-wiki": 582,
+        "ja-literature": 1115,
+        "code-python": 1098,
+        "code-zh-comments": 484
+      }
+    },
+    {
+      "id": "hf-mistral-small-4-119b-2603",
+      "kind": "hf-tokenizers",
+      "provider": "mistral",
+      "label": "mistralai/Mistral-Small-4-119B-2603 tokenizer.json",
+      "models": [
+        "mistral/mistral-small-2603"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603/blob/7ecb947bde3885a67436a956c76681660eb32456/tokenizer.json",
+        "repo": "mistralai/Mistral-Small-4-119B-2603",
+        "revision": "7ecb947bde3885a67436a956c76681660eb32456",
+        "file": "tokenizer.json",
+        "file_sha256": "2ba5b3330fd84d5376fcca797cfb3b42eee6241ce23e3271e6fb2a115a8751bd",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 955,
+        "zh-chat": 590,
+        "zh-wiki": 734,
+        "udhr-zh": 916,
+        "zh-classical": 697,
+        "zh-en-tech": 731,
+        "udhr-en": 738,
+        "ja-wiki": 600,
+        "ja-literature": 983,
+        "code-python": 1112,
+        "code-zh-comments": 538
+      }
+    },
+    {
+      "id": "hf-kimi-k3",
+      "kind": "hf-tiktoken",
+      "provider": "moonshot",
+      "label": "moonshotai/Kimi-K3 tiktoken.model",
+      "models": [
+        "moonshot/kimi-k3"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/moonshotai/Kimi-K3/blob/c7945ea0e737dcaddd22c68ddb7639b1407c081c/tiktoken.model",
+        "repo": "moonshotai/Kimi-K3",
+        "revision": "c7945ea0e737dcaddd22c68ddb7639b1407c081c",
+        "file": "tiktoken.model",
+        "file_sha256": "b6c497a7469b33ced9c38afb1ad6e47f03f5e5dc05f15930799210ec050c5103",
+        "library": "tiktoken 0.14.0",
+        "pattern_from": "https://huggingface.co/moonshotai/Kimi-K3/blob/c7945ea0e737dcaddd22c68ddb7639b1407c081c/tokenization_kimi.py"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 558,
+        "zh-chat": 381,
+        "zh-wiki": 482,
+        "udhr-zh": 544,
+        "zh-classical": 642,
+        "zh-en-tech": 460,
+        "udhr-en": 728,
+        "ja-wiki": 597,
+        "ja-literature": 1106,
+        "code-python": 1078,
+        "code-zh-comments": 476
+      }
+    },
+    {
+      "id": "hf-kimi-k3.1-pro",
+      "kind": "hf-tiktoken",
+      "provider": "moonshot",
+      "label": "moonshotai/Kimi-K3.1-Pro tiktoken.model",
+      "models": [
+        "moonshot/kimi-k3.1-pro",
+        "moonshot/kimi-k3.1-pro-highspeed"
+      ],
+      "basis": "The highspeed model is the same model served faster, per Moonshot's model list.",
+      "source": {
+        "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/80aff651e9b2d2f5b9f70f92a0a7a77054418e16/tiktoken.model",
+        "repo": "moonshotai/Kimi-K3.1-Pro",
+        "revision": "80aff651e9b2d2f5b9f70f92a0a7a77054418e16",
+        "file": "tiktoken.model",
+        "file_sha256": "b6c497a7469b33ced9c38afb1ad6e47f03f5e5dc05f15930799210ec050c5103",
+        "library": "tiktoken 0.14.0",
+        "pattern_from": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/80aff651e9b2d2f5b9f70f92a0a7a77054418e16/tokenization_kimi.py"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 558,
+        "zh-chat": 381,
+        "zh-wiki": 482,
+        "udhr-zh": 544,
+        "zh-classical": 642,
+        "zh-en-tech": 460,
+        "udhr-en": 728,
+        "ja-wiki": 597,
+        "ja-literature": 1106,
+        "code-python": 1078,
+        "code-zh-comments": 476
+      }
+    },
+    {
+      "id": "tiktoken-o200k_base",
+      "kind": "tiktoken",
+      "provider": "openai",
+      "label": "tiktoken o200k_base",
+      "models": [
+        "openai/gpt-5-search-api",
+        "openai/gpt-5.2",
+        "openai/gpt-5.2-pro",
+        "openai/gpt-5.4",
+        "openai/gpt-5.4-mini",
+        "openai/gpt-5.4-pro",
+        "openai/gpt-5.5",
+        "openai/gpt-5.5-pro",
+        "openai/gpt-5.6-cyber",
+        "openai/gpt-5.6-luna",
+        "openai/gpt-5.6-sol",
+        "openai/gpt-5.6-terra"
+      ],
+      "basis": "tiktoken.encoding_name_for_model() maps these model ids to this encoding.",
+      "source": {
+        "url": "https://github.com/openai/tiktoken",
+        "library": "tiktoken 0.14.0",
+        "encoding": "o200k_base"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 761,
+        "zh-chat": 510,
+        "zh-wiki": 624,
+        "udhr-zh": 821,
+        "zh-classical": 663,
+        "zh-en-tech": 584,
+        "udhr-en": 726,
+        "ja-wiki": 587,
+        "ja-literature": 1085,
+        "code-python": 1082,
+        "code-zh-comments": 480
+      }
+    },
+    {
+      "id": "hf-step-3.5-flash",
+      "kind": "hf-tokenizers",
+      "provider": "stepfun",
+      "label": "stepfun-ai/Step-3.5-Flash tokenizer.json",
+      "models": [
+        "stepfun/step-3.5-flash",
+        "stepfun/step-3.5-flash-2603"
+      ],
+      "basis": "step-3.5-flash-2603 is a dated snapshot of step-3.5-flash.",
+      "source": {
+        "url": "https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/tokenizer.json",
+        "repo": "stepfun-ai/Step-3.5-Flash",
+        "revision": "ab446a3de5e171ea341227e24bb1f090e1b771f7",
+        "file": "tokenizer.json",
+        "file_sha256": "b564c620eb77fa11d0926011c2202347d6cfc358d79724ee04ae7007e13636f0",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 594,
+        "zh-chat": 403,
+        "zh-wiki": 512,
+        "udhr-zh": 573,
+        "zh-classical": 577,
+        "zh-en-tech": 479,
+        "udhr-en": 714,
+        "ja-wiki": 465,
+        "ja-literature": 953,
+        "code-python": 1132,
+        "code-zh-comments": 494
+      }
+    },
+    {
+      "id": "hf-step-3.7-flash",
+      "kind": "hf-tokenizers",
+      "provider": "stepfun",
+      "label": "stepfun-ai/Step-3.7-Flash tokenizer.json",
+      "models": [
+        "stepfun/step-3.7-flash"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/stepfun-ai/Step-3.7-Flash/blob/5f6244077ac62e04eec3f320501ff8c2b293373a/tokenizer.json",
+        "repo": "stepfun-ai/Step-3.7-Flash",
+        "revision": "5f6244077ac62e04eec3f320501ff8c2b293373a",
+        "file": "tokenizer.json",
+        "file_sha256": "b564c620eb77fa11d0926011c2202347d6cfc358d79724ee04ae7007e13636f0",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 594,
+        "zh-chat": 403,
+        "zh-wiki": 512,
+        "udhr-zh": 573,
+        "zh-classical": 577,
+        "zh-en-tech": 479,
+        "udhr-en": 714,
+        "ja-wiki": 465,
+        "ja-literature": 953,
+        "code-python": 1132,
+        "code-zh-comments": 494
+      }
+    },
+    {
+      "id": "hf-step-5-preview",
+      "kind": "hf-tokenizers",
+      "provider": "stepfun",
+      "label": "stepfun-ai/Step-5-Preview tokenizer.json",
+      "models": [
+        "stepfun/step-5-preview"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/stepfun-ai/Step-5-Preview/blob/364b3b03fed2477aa0953fe855a2c4c8c48ee3cc/tokenizer.json",
+        "repo": "stepfun-ai/Step-5-Preview",
+        "revision": "364b3b03fed2477aa0953fe855a2c4c8c48ee3cc",
+        "file": "tokenizer.json",
+        "file_sha256": "b564c620eb77fa11d0926011c2202347d6cfc358d79724ee04ae7007e13636f0",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 594,
+        "zh-chat": 403,
+        "zh-wiki": 512,
+        "udhr-zh": 573,
+        "zh-classical": 577,
+        "zh-en-tech": 479,
+        "udhr-en": 714,
+        "ja-wiki": 465,
+        "ja-literature": 953,
+        "code-python": 1132,
+        "code-zh-comments": 494
+      }
+    },
+    {
+      "id": "hf-glm-4.5",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-4.5 tokenizer.json",
+      "models": [
+        "zhipu/glm-4.5"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-4.5/blob/cbb2c7cfb52fa128a9660cb1a7a78e017899e115/tokenizer.json",
+        "repo": "zai-org/GLM-4.5",
+        "revision": "cbb2c7cfb52fa128a9660cb1a7a78e017899e115",
+        "file": "tokenizer.json",
+        "file_sha256": "9340665016419c825c4bdabbcc9acc43b7ca2c68ce142724afa829abb1be5efd",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1006,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-4.5-air",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-4.5-Air tokenizer.json",
+      "models": [
+        "zhipu/glm-4.5-air"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-4.5-Air/blob/a24ceef6ce4f3536971efe9b778bdaa1bab18daa/tokenizer.json",
+        "repo": "zai-org/GLM-4.5-Air",
+        "revision": "a24ceef6ce4f3536971efe9b778bdaa1bab18daa",
+        "file": "tokenizer.json",
+        "file_sha256": "9340665016419c825c4bdabbcc9acc43b7ca2c68ce142724afa829abb1be5efd",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1006,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-4.5v",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-4.5V tokenizer.json",
+      "models": [
+        "zhipu/glm-4.5v"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-4.5V/blob/ed47433b37111465ec527affaaddceff371bca04/tokenizer.json",
+        "repo": "zai-org/GLM-4.5V",
+        "revision": "ed47433b37111465ec527affaaddceff371bca04",
+        "file": "tokenizer.json",
+        "file_sha256": "9340665016419c825c4bdabbcc9acc43b7ca2c68ce142724afa829abb1be5efd",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1006,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-4.6",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-4.6 tokenizer.json",
+      "models": [
+        "zhipu/glm-4.6"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-4.6/blob/be72194883d968d7923a07e2f61681ea9a2826d1/tokenizer.json",
+        "repo": "zai-org/GLM-4.6",
+        "revision": "be72194883d968d7923a07e2f61681ea9a2826d1",
+        "file": "tokenizer.json",
+        "file_sha256": "9340665016419c825c4bdabbcc9acc43b7ca2c68ce142724afa829abb1be5efd",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1006,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-4.6v",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-4.6V tokenizer.json",
+      "models": [
+        "zhipu/glm-4.6v"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-4.6V/blob/4e2d47eb0b41c5280d8294b17cef9e94fdcfff46/tokenizer.json",
+        "repo": "zai-org/GLM-4.6V",
+        "revision": "4e2d47eb0b41c5280d8294b17cef9e94fdcfff46",
+        "file": "tokenizer.json",
+        "file_sha256": "9340665016419c825c4bdabbcc9acc43b7ca2c68ce142724afa829abb1be5efd",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1006,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-4.6v-flash",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-4.6V-Flash tokenizer.json",
+      "models": [
+        "zhipu/glm-4.6v-flash"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-4.6V-Flash/blob/411bb4d77144a3f03accbf4b780f5acb8b7cde4e/tokenizer.json",
+        "repo": "zai-org/GLM-4.6V-Flash",
+        "revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+        "file": "tokenizer.json",
+        "file_sha256": "9340665016419c825c4bdabbcc9acc43b7ca2c68ce142724afa829abb1be5efd",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1006,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-4.7",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-4.7 tokenizer.json",
+      "models": [
+        "zhipu/glm-4.7"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/tokenizer.json",
+        "repo": "zai-org/GLM-4.7",
+        "revision": "602d01efcdd332c5238ca4bcede555defbe83eb7",
+        "file": "tokenizer.json",
+        "file_sha256": "9340665016419c825c4bdabbcc9acc43b7ca2c68ce142724afa829abb1be5efd",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1006,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-4.7-flash",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-4.7-Flash tokenizer.json",
+      "models": [
+        "zhipu/glm-4.7-flash"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/tokenizer.json",
+        "repo": "zai-org/GLM-4.7-Flash",
+        "revision": "7dd20894a642a0aa287e9827cb1a1f7f91386b67",
+        "file": "tokenizer.json",
+        "file_sha256": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1000,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-5",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-5 tokenizer.json",
+      "models": [
+        "zhipu/glm-5"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/tokenizer.json",
+        "repo": "zai-org/GLM-5",
+        "revision": "c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2",
+        "file": "tokenizer.json",
+        "file_sha256": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1000,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-5.1",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-5.1 tokenizer.json",
+      "models": [
+        "zhipu/glm-5.1"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-5.1/blob/26e1bd6e011feb778d25ae34b09b07074139d92d/tokenizer.json",
+        "repo": "zai-org/GLM-5.1",
+        "revision": "26e1bd6e011feb778d25ae34b09b07074139d92d",
+        "file": "tokenizer.json",
+        "file_sha256": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1000,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-5.2",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-5.2 tokenizer.json",
+      "models": [
+        "zhipu/glm-5.2"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-5.2/blob/cf457fa734ab149ffef225f80893eb38c6ff5cdc/tokenizer.json",
+        "repo": "zai-org/GLM-5.2",
+        "revision": "cf457fa734ab149ffef225f80893eb38c6ff5cdc",
+        "file": "tokenizer.json",
+        "file_sha256": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1000,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-5.3",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-5.3 tokenizer.json",
+      "models": [
+        "zhipu/glm-5.3"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-5.3/blob/ba32f8c19c8738e2c57c71798c601d477a7bf844/tokenizer.json",
+        "repo": "zai-org/GLM-5.3",
+        "revision": "ba32f8c19c8738e2c57c71798c601d477a7bf844",
+        "file": "tokenizer.json",
+        "file_sha256": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1000,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    },
+    {
+      "id": "hf-glm-5.3-flash",
+      "kind": "hf-tokenizers",
+      "provider": "zhipu",
+      "label": "zai-org/GLM-5.3-Flash tokenizer.json",
+      "models": [
+        "zhipu/glm-5.3-flash"
+      ],
+      "basis": "Open-weight release of the same model on the provider's official Hugging Face account.",
+      "source": {
+        "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/blob/46a050bec13002ad29ee795c16e61cf4fa3c4a9c/tokenizer.json",
+        "repo": "zai-org/GLM-5.3-Flash",
+        "revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+        "file": "tokenizer.json",
+        "file_sha256": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d",
+        "library": "tokenizers 0.23.3"
+      },
+      "measured_at": "2026-11-30",
+      "counts": {
+        "zh-news": 601,
+        "zh-chat": 417,
+        "zh-wiki": 524,
+        "udhr-zh": 593,
+        "zh-classical": 641,
+        "zh-en-tech": 488,
+        "udhr-en": 725,
+        "ja-wiki": 558,
+        "ja-literature": 1000,
+        "code-python": 1074,
+        "code-zh-comments": 469
+      }
+    }
+  ]
+}

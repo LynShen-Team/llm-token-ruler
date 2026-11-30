@@ -1,0 +1,172 @@
+# The fixed corpus. Every text is stored verbatim in corpus/texts/<id>.txt (UTF-8, NFC, "\n" line ends,
+# leading/trailing spaces of each line and empty lines removed). Changing a text changes every result, so
+# text changes go through a pull request and the measuring job re-runs.
+#
+# unit: what "per 1,000" is counted in for this sample.
+#   hanzi = Han characters, zi = Chinese word count (Word-style), char = Unicode characters, word = English words.
+# headline: true marks the modern simplified-Chinese samples that make up the "Chinese" summary.
+version: 1
+samples:
+  - id: zh-news
+    title: { zh: "中文新闻", en: "Chinese news" }
+    lang: zh-Hans
+    kind: news
+    unit: hanzi
+    headline: true
+    source:
+      name: "Wikinews (zh), two archived articles, simplified view"
+      urls:
+        - https://zh.wikinews.org/w/index.php?oldid=275220&variant=zh-cn
+        - https://zh.wikinews.org/w/index.php?oldid=280804&variant=zh-cn
+      author: Wikinews contributors
+      retrieved: "2026-11-30"
+    license: { id: CC-BY-4.0, url: https://creativecommons.org/licenses/by/4.0/ }
+    notes: Article bodies only (dateline, image captions, section titles and source lists removed).
+
+  - id: zh-chat
+    title: { zh: "中文对话", en: "Chinese chat" }
+    lang: zh-Hans
+    kind: chat
+    unit: hanzi
+    headline: true
+    source:
+      name: Written for this project (a user/assistant travel-planning chat)
+      urls: []
+      author: llm-token-ruler contributors
+      retrieved: "2026-11-30"
+    license: { id: CC0-1.0, url: https://creativecommons.org/publicdomain/zero/1.0/ }
+    notes: Plain text with role labels, the way a chat transcript is pasted into a prompt.
+
+  - id: zh-wiki
+    title: { zh: "中文百科", en: "Chinese encyclopedia" }
+    lang: zh-Hans
+    kind: encyclopedia
+    unit: hanzi
+    headline: true
+    source:
+      name: "Chinese Wikipedia, 大熊猫 (lead and naming section), zh-cn view"
+      urls:
+        - https://zh.wikipedia.org/w/index.php?oldid=95608796&variant=zh-cn
+      author: Wikipedia contributors
+      retrieved: "2026-11-30"
+    license: { id: CC-BY-SA-4.0, url: https://creativecommons.org/licenses/by-sa/4.0/ }
+    notes: Footnote markers removed.
+
+  - id: udhr-zh
+    title: { zh: "世界人权宣言（中文）", en: "UDHR (Chinese)" }
+    lang: zh-Hans
+    kind: legal
+    unit: hanzi
+    headline: true
+    parallel: udhr-en
+    source:
+      name: "Universal Declaration of Human Rights, official Chinese text: preamble and articles 1-10"
+      urls:
+        - https://www.un.org/zh/about-us/universal-declaration-of-human-rights
+      author: United Nations General Assembly, resolution 217 A (III)
+      retrieved: "2026-11-30"
+    license: { id: public-domain, url: https://en.wikisource.org/wiki/Template:PD-UN }
+    notes: Official UN document. Same passage as udhr-en.
+
+  - id: zh-classical
+    title: { zh: "文言（史记，繁体）", en: "Classical Chinese (Shiji, traditional)" }
+    lang: lzh-Hant
+    kind: classical
+    unit: hanzi
+    headline: false
+    source:
+      name: "Shiji, chapter 7 (Annals of Xiang Yu), opening; Wikisource punctuated edition"
+      urls:
+        - https://zh.wikisource.org/w/index.php?oldid=13508771
+      author: Sima Qian; punctuation by Wikisource contributors
+      retrieved: "2026-11-30"
+    license: { id: public-domain, url: https://zh.wikisource.org/wiki/Wikisource:著作权信息 }
+    notes: The text is public domain. Modern punctuation added by Wikisource editors is available under CC BY-SA 4.0. Kept in traditional characters as published.
+
+  - id: zh-en-tech
+    title: { zh: "中英混排（技术）", en: "Chinese with English terms" }
+    lang: zh-Hans
+    kind: mixed
+    unit: zi
+    headline: false
+    source:
+      name: "Chinese Wikipedia, Git (sections on features and design), zh-cn view"
+      urls:
+        - https://zh.wikipedia.org/w/index.php?oldid=95241490&variant=zh-cn
+      author: Wikipedia contributors
+      retrieved: "2026-11-30"
+    license: { id: CC-BY-SA-4.0, url: https://creativecommons.org/licenses/by-sa/4.0/ }
+    notes: Footnote markers removed.
+
+  - id: udhr-en
+    title: { zh: "世界人权宣言（英文对照）", en: "UDHR (English)" }
+    lang: en
+    kind: legal
+    unit: word
+    headline: false
+    parallel: udhr-zh
+    source:
+      name: "Universal Declaration of Human Rights, official English text: preamble and articles 1-10"
+      urls:
+        - https://www.un.org/en/about-us/universal-declaration-of-human-rights
+      author: United Nations General Assembly, resolution 217 A (III)
+      retrieved: "2026-11-30"
+    license: { id: public-domain, url: https://en.wikisource.org/wiki/Template:PD-UN }
+    notes: Same passage as udhr-zh, for a direct Chinese/English comparison.
+
+  - id: ja-wiki
+    title: { zh: "日文（百科）", en: "Japanese encyclopedia" }
+    lang: ja
+    kind: encyclopedia
+    unit: char
+    headline: false
+    source:
+      name: "Japanese Wikipedia, 機械学習 (lead and definition)"
+      urls:
+        - https://ja.wikipedia.org/w/index.php?oldid=111026041
+      author: Wikipedia contributors
+      retrieved: "2026-11-30"
+    license: { id: CC-BY-SA-4.0, url: https://creativecommons.org/licenses/by-sa/4.0/ }
+    notes: Footnote markers removed.
+
+  - id: ja-literature
+    title: { zh: "日文（小说）", en: "Japanese fiction" }
+    lang: ja
+    kind: literature
+    unit: char
+    headline: false
+    source:
+      name: "Natsume Soseki, I Am a Cat (吾輩は猫である), opening, Aozora Bunko"
+      urls:
+        - https://www.aozora.gr.jp/cards/000148/card789.html
+      author: Natsume Soseki (1867-1916)
+      retrieved: "2026-11-30"
+    license: { id: public-domain, url: https://www.aozora.gr.jp/guide/kijyunn.html }
+    notes: Ruby (furigana) readings removed.
+
+  - id: code-python
+    title: { zh: "代码（Python）", en: "Code (Python)" }
+    lang: code
+    kind: code
+    unit: char
+    headline: false
+    source:
+      name: "CPython 3.13.0, Lib/textwrap.py, line 373 to end (wrap, fill, shorten, dedent, indent)"
+      urls:
+        - https://github.com/python/cpython/blob/v3.13.0/Lib/textwrap.py#L373
+      author: Python Software Foundation and contributors
+      retrieved: "2026-11-30"
+    license: { id: PSF-2.0, url: https://github.com/python/cpython/blob/v3.13.0/LICENSE }
+
+  - id: code-zh-comments
+    title: { zh: "代码（中文注释）", en: "Code with Chinese comments" }
+    lang: code
+    kind: code
+    unit: char
+    headline: false
+    source:
+      name: Written for this project (a small Python script with Chinese docstrings and comments)
+      urls: []
+      author: llm-token-ruler contributors
+      retrieved: "2026-11-30"
+    license: { id: CC0-1.0, url: https://creativecommons.org/publicdomain/zero/1.0/ }

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lynshen-team.github.io/llm-token-ruler/v1/measurements.schema.json",
+  "title": "llm-token-ruler raw measurements",
+  "description": "Token count of every corpus text for every measuring method. Written by scripts/measure_local.py and scripts/measure_api.py.",
+  "type": "object",
+  "required": ["version", "corpus", "methods"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "corpus": {
+      "description": "sha256 of each corpus text the local counts were taken on.",
+      "type": "object",
+      "additionalProperties": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+    },
+    "methods": { "type": "array", "items": { "$ref": "#/$defs/method" } }
+  },
+  "$defs": {
+    "method": {
+      "type": "object",
+      "required": ["id", "kind", "provider", "label", "models", "basis", "source", "measured_at", "counts"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+        "kind": { "enum": ["tiktoken", "hf-tokenizers", "hf-tiktoken", "api"] },
+        "provider": { "type": "string" },
+        "label": { "type": "string" },
+        "models": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[a-z0-9-]+/.+$" } },
+        "basis": { "type": "string" },
+        "source": {
+          "type": "object",
+          "required": ["url"],
+          "properties": {
+            "url": { "type": "string", "format": "uri" },
+            "repo": { "type": "string" },
+            "revision": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+            "file": { "type": "string" },
+            "file_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+            "library": { "type": "string" },
+            "encoding": { "type": "string" },
+            "pattern_from": { "type": "string", "format": "uri" },
+            "endpoint": { "type": "string" },
+            "baseline": { "type": "string" },
+            "baseline_tokens": { "type": "integer" }
+          },
+          "additionalProperties": false
+        },
+        "corpus_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "measured_at": { "type": "string", "format": "date" },
+        "counts": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 1 } }
+      }
+    }
+  }
+}

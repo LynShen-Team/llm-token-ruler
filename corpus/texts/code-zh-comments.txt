@@ -1,0 +1,57 @@
+import csv
+from dataclasses import dataclass
+from datetime import date
+
+
+@dataclass
+class Order:
+    """一条订单记录。金额以分为单位，避免浮点误差。"""
+
+    order_id: str
+    customer: str
+    amount_cents: int
+    created: date
+
+
+def load_orders(path: str) -> list[Order]:
+    """从 CSV 读取订单。表头必须是 order_id, customer, amount_cents, created。"""
+    orders = []
+    with open(path, newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            # 跳过金额为空的行（通常是被取消的订单）
+            if not row["amount_cents"]:
+                continue
+            orders.append(
+                Order(
+                    order_id=row["order_id"],
+                    customer=row["customer"].strip(),
+                    amount_cents=int(row["amount_cents"]),
+                    created=date.fromisoformat(row["created"]),
+                )
+            )
+    return orders
+
+
+def monthly_totals(orders: list[Order]) -> dict[str, int]:
+    """按月汇总金额，键的格式是 "2024-05"。"""
+    totals: dict[str, int] = {}
+    for o in orders:
+        key = o.created.strftime("%Y-%m")
+        totals[key] = totals.get(key, 0) + o.amount_cents
+    return dict(sorted(totals.items()))
+
+
+def top_customers(orders: list[Order], n: int = 5) -> list[tuple[str, int]]:
+    """返回消费最多的前 n 位客户及其总金额。"""
+    spent: dict[str, int] = {}
+    for o in orders:
+        spent[o.customer] = spent.get(o.customer, 0) + o.amount_cents
+    # 金额相同时按客户名排序，保证结果稳定
+    return sorted(spent.items(), key=lambda kv: (-kv[1], kv[0]))[:n]
+
+
+if __name__ == "__main__":
+    data = load_orders("orders.csv")
+    for month, cents in monthly_totals(data).items():
+        print(f"{month}: {cents / 100:.2f} 元")
+    print("消费最多的客户：", top_customers(data))

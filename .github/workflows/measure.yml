@@ -1,0 +1,104 @@
+name: Measure
+
+# Re-counts every corpus text with the official tokenizers. Runs daily: a new tokenizer file on Hugging Face,
+# a new tiktoken release in uv.lock (Dependabot) or a corpus change all show up here. If any count changes, the
+# new data/measurements.json goes to the branch `measure/auto` and a pull request reports the change.
+# The token-counting APIs run weekly (and on demand) for the providers whose key is set as a repository secret.
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # local tokenizers, daily
+    - cron: "47 2 * * 1"   # plus counting APIs, Mondays
+  workflow_dispatch:
+    inputs:
+      api:
+        description: "Also call the token-counting APIs (needs their secrets)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["corpus/**", "config/**", "uv.lock"]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: measure
+  cancel-in-progress: false
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: .cache/tokenizers
+          key: tokenizers-${{ github.run_id }}
+          restore-keys: tokenizers-
+
+      - name: Count with official open tokenizers
+        run: uv run --locked scripts/measure_local.py --summary "$RUNNER_TEMP/local.md"
+
+      - name: Count with official token-counting APIs
+        if: github.event.schedule == '47 2 * * 1' || (github.event_name == 'workflow_dispatch' && inputs.api)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
+        run: uv run --locked scripts/measure_api.py --summary "$RUNNER_TEMP/api.md"
+
+      - name: Validate and build with the new counts
+        run: uv run --locked scripts/build.py
+
+      - name: Summary
+        id: diff
+        run: |
+          cat "$RUNNER_TEMP"/*.md > "$RUNNER_TEMP/body.md"
+          cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
+          if git diff --quiet -- data/measurements.json; then echo "changed=0" >> "$GITHUB_OUTPUT"; else echo "changed=1" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Push new counts to measure/auto
+        if: steps.diff.outputs.changed == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B measure/auto
+          git add data/measurements.json
+          git commit -m "measure: token counts changed"
+          git push -f origin measure/auto
+
+      - name: Open or update the pull request
+        if: steps.diff.outputs.changed == '1'
+        uses: actions/github-script@v8
+        env:
+          BODY: ${{ runner.temp }}/body.md
+        with:
+          script: |
+            const fs = require('fs');
+            const { owner, repo } = context.repo;
+            const body = fs.readFileSync(process.env.BODY, 'utf8') +
+              '\n\n---\nOpened by the scheduled measuring job. Check the changed counts, then merge to publish them.';
+            const title = 'Token counts changed';
+            const { data: open } = await github.rest.pulls.list({ owner, repo, state: 'open', head: `${owner}:measure/auto` });
+            try {
+              if (open.length) {
+                await github.rest.pulls.update({ owner, repo, pull_number: open[0].number, body: body.slice(0, 65000) });
+              } else {
+                await github.rest.pulls.create({ owner, repo, title, head: 'measure/auto', base: 'main', body: body.slice(0, 65000) });
+              }
+            } catch (e) {
+              // Pull requests from Actions can be disabled in the repository settings; fall back to an issue.
+              const compare = `${context.serverUrl}/${owner}/${repo}/compare/main...measure/auto?expand=1`;
+              await github.rest.issues.create({ owner, repo, title, labels: ['measurement'], body: body.slice(0, 60000) + `\n\nBranch: ${compare}` });
+            }

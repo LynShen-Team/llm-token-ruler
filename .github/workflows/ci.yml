@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - name: Validate corpus, measurements and results against the schemas; build the site
+        run: uv run --locked scripts/build.py
+      - name: Check build output
+        run: |
+          test -s dist/v1/results.json
+          test -s dist/v1/results.csv
+          test -s dist/index.html
+          test -s dist/en/index.html
+          python3 -c "import json; d=json.load(open('dist/v1/results.json')); m=[x for x in d['models'] if x['method']]; print(len(d['models']), 'models,', len(m), 'measured'); assert m and d['summary']['fewest_tokens']"
