@@ -121,3 +121,5 @@ table.grid { width: 100%; border-collapse: collapse; font-size: 14px; }
   .bars li { grid-template-columns: minmax(0, 9em) 1fr 3em; }
   .answer .fig { font-size: 34px; }
 }
+#grid { min-width: 720px; }
+#grid td:first-child { min-width: 13em; }

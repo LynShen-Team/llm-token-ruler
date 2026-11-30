@@ -107,7 +107,8 @@ with source, exact revision and licence. Their character, Han-character, *zi* an
 - [`measure.yml`](.github/workflows/measure.yml) runs every day. It downloads the current tokenizer files, counts
   again, and compares with [`data/measurements.json`](data/measurements.json). If any count changed (a new
   tokenizer file, a new tiktoken in `uv.lock`, a corpus edit), it pushes the new counts to the branch
-  `measure/auto` and opens a pull request that lists every change.
+  `measure/auto` and opens an issue labelled `measurement` that lists every change and links the branch (a pull
+  request instead, where the repository lets Actions open one). A maintainer reviews it and merges the branch.
 - Once a week it also calls the token-counting APIs for providers whose key is set.
 - [`pages.yml`](.github/workflows/pages.yml) rebuilds the site daily with the latest prices.
 - [`ci.yml`](.github/workflows/ci.yml) validates the corpus manifest, the measurements and the generated results

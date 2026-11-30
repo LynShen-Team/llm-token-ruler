@@ -61,7 +61,7 @@ T = {
             "数的是纯文本本身：不加对话模板、不加开头结尾的特殊 token。计数接口会多算几个消息外壳的 token，已用同一请求里只放一个字母“x”的结果扣掉，误差最多 1 个。",
             "“每千汉字”= 现代中文合计的 token 数 ÷ 汉字数 × 1000，标点等非汉字的 token 也算在内。费用 = 每个汉字的 token 数 × 1 万 × 每百万 token 单价。输出费用假设模型输出同样的文字。",
             "价格读 llm-pricebook 的主价格（标准档、不分区域），币种照官方原样；换算用欧洲央行参考汇率，只供比较。",
-            "分词器文件或 tiktoken 版本变了会自动重测，结果有变化就开 PR。拿不到官方来源的模型标“未测”，不估算。",
+            "分词器文件或 tiktoken 版本变了会自动重测，结果有变化就开 issue 报告、新结果推到单独分支等人审核。拿不到官方来源的模型标“未测”，不估算。",
         ],
         "faq_h": "常见问题",
         "faq": [
@@ -124,7 +124,7 @@ T = {
             "Plain text is counted: no chat template and no special begin/end tokens. Counting APIs add a few tokens of message framing; these are removed by subtracting the count of the same request holding the single letter “x” (at most 1 token off).",
             "“Per 1,000 Han characters” = tokens of all modern Chinese samples ÷ their Han characters × 1,000, so punctuation tokens are included. Cost = tokens per character × 10,000 × price per 1M tokens. Output cost assumes the model writes the same text.",
             "Prices are llm-pricebook main prices (standard tier, no region) in the official currency; conversions use ECB reference rates and are for comparison only.",
-            "When a tokenizer file or tiktoken changes, a scheduled job measures again and opens a pull request if any count moved. Models without an official source are shown as not measured, never estimated.",
+            "When a tokenizer file or tiktoken changes, a scheduled job measures again; if any count moved it pushes the new counts to a review branch and opens an issue. Models without an official source are shown as not measured, never estimated.",
         ],
         "faq_h": "FAQ",
         "faq": [
@@ -332,6 +332,7 @@ def render_page(res: dict, lang: str, site_url: str, repo_url: str, pb_site: str
 <link rel="canonical" href="{canonical}">
 <link rel="alternate" hreflang="zh-CN" href="{site_url}">
 <link rel="alternate" hreflang="en" href="{site_url}en/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect x=%221%22 y=%227%22 width=%2214%22 height=%222%22 fill=%22%230f5257%22/%3E%3Crect x=%221%22 y=%224%22 width=%222%22 height=%228%22 fill=%22%230f5257%22/%3E%3Crect x=%2213%22 y=%224%22 width=%222%22 height=%228%22 fill=%22%230f5257%22/%3E%3C/svg%3E">
 <link rel="stylesheet" href="{base}assets/style.css">
 <script type="application/ld+json">{json.dumps(ds_ld, ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>

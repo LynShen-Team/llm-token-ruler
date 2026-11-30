@@ -59,7 +59,7 @@ curl -s https://lynshen-team.github.io/llm-token-ruler/v1/results.json \
 
 ## 自动重测
 
-- [`measure.yml`](.github/workflows/measure.yml) 每天跑一次：下载最新的分词器文件重新计数，和 [`data/measurements.json`](data/measurements.json) 比较。任何一个数变了（分词器文件更新、`uv.lock` 里的 tiktoken 升级、语料修改），就把新结果推到 `measure/auto` 分支并开 PR，列出每一处变化。
+- [`measure.yml`](.github/workflows/measure.yml) 每天跑一次：下载最新的分词器文件重新计数，和 [`data/measurements.json`](data/measurements.json) 比较。任何一个数变了（分词器文件更新、`uv.lock` 里的 tiktoken 升级、语料修改），就把新结果推到 `measure/auto` 分支，并开一个带 `measurement` 标签的 issue 列出每一处变化、附上分支链接（仓库允许 Actions 开 PR 时改为开 PR），由维护者审核后合并。
 - 每周一另外调用一次各家的计数接口（只调有 key 的）。
 - [`pages.yml`](.github/workflows/pages.yml) 每天用最新价格重建网站。
 - [`ci.yml`](.github/workflows/ci.yml) 每次推送和 PR 都按 JSON Schema 校验语料清单、原始计数和生成的结果。
