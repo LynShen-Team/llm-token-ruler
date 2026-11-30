@@ -35,7 +35,7 @@ curl -s https://lynshen-team.github.io/llm-token-ruler/v1/results.json \
   - 字符数 = Unicode 字符数；汉字数 = 汉字（Han 文字）的个数；字数 = 按 Word 的中文字数规则（每个中日韩字符或全角标点算 1，每串连续的其他字母或数字算 1）；英文词数 = 拉丁字母单词和数字。
   - “每千汉字多少 token” = 现代中文样本的 token 总数 ÷ 汉字总数 × 1000，标点等非汉字的 token 也算在里面；“每百万 token 约多少汉字”是它的倒数。
   - 每段语料也有各自的单位：中文按汉字，日文和代码按字符，英文按词，中英混排按字数。
-- **费用。** 每单位 token 数 × 1 万 × 每百万 token 单价 ÷ 100 万。单价取 [llm-pricebook](https://github.com/LynShen-Team/llm-pricebook) 的主价格（`prices[0]`：标准档、不分区域），币种照官方原样；`converted` 里的人民币、美元是按 `prices.fx` 的欧洲央行参考汇率换算的，只供比较。输出费用假设模型输出的是同样的文字。
+- **费用。** 每单位 token 数 × 1 万 × 每百万 token 单价 ÷ 100 万。单价取 [ai-almanac](https://github.com/LynShen-Team/ai-almanac/tree/main/prices) 的主价格（`prices[0]`：标准档、不分区域），币种照官方原样；`converted` 里的人民币、美元是按 `prices.fx` 的欧洲央行参考汇率换算的，只供比较。输出费用假设模型输出的是同样的文字。
 - **哪些模型。** llm-pricebook 里所有没被弃用的模型。网站第一屏只比在售、价格不为 0 的模型。
 
 ## 语料

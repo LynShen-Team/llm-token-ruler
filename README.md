@@ -75,7 +75,7 @@ curl -s https://lynshen-team.github.io/llm-token-ruler/v1/results.json \
   - Each sample also has its own unit (Han characters for Chinese, characters for Japanese and code, words for
     English, *zi* for mixed Chinese/English).
 - **Cost.** tokens per unit × 10,000 × price per 1M tokens ÷ 1,000,000, with the main price (`prices[0]`: standard
-  tier, no region) from [llm-pricebook](https://github.com/LynShen-Team/llm-pricebook). Costs stay in the currency
+  tier, no region) from [ai-almanac](https://github.com/LynShen-Team/ai-almanac/tree/main/prices). Costs stay in the currency
   the provider publishes. The `converted` CNY/USD values use the ECB reference rate in `prices.fx` and are for
   comparison only. Output cost assumes the model writes text that tokenizes the same way.
 - **Which models.** Every model in llm-pricebook that is not deprecated. The first screen of the site compares
