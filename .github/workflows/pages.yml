@@ -28,7 +28,7 @@ jobs:
           python-version: "3.12"
       - run: uv run --locked scripts/build.py
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
