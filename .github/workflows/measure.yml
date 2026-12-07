@@ -80,7 +80,7 @@ jobs:
 
       - name: Open or update the pull request
         if: steps.diff.outputs.changed == '1'
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           BODY: ${{ runner.temp }}/body.md
         with:
