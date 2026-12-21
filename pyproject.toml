@@ -6,7 +6,7 @@ license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
   "tiktoken==0.14.0",
-  "tokenizers==0.23.3",
+  "tokenizers==1.0.0",
   "pyyaml==6.0.4",
   "jsonschema==4.26.0",
   "regex==2026.12.2",
